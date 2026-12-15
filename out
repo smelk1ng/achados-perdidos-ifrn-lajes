@@ -1,1 +1,0 @@
-        List^ = usuarios.findAll().stream()
