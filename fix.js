@@ -1,0 +1,1 @@
+var fso=new ActiveXObject('Scripting.FileSystemObject'),p='C:\\IFRN_ACHADOS_PERDIDOS\\src\\main\\java\\br\\edu\\ifrn\\achados\\ApiController.java',t=fso.OpenTextFile(p,1,false,-1).ReadAll();t=t.replace(/ResponseEntity,'ResponseEntity,'List;var o=fso.CreateTextFile(p,true,-1);o.Write(t);o.Close(); 
